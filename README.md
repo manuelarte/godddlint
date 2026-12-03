@@ -33,7 +33,7 @@ by using the [module plugin](https://golangci-lint.run/docs/plugins/module-plugi
 Example `custom-gcl.yml` with this module plugin:
 
 ```yaml
-version: v2.12.2
+version: v2.15.0
 plugins:
   - module: "github.com/manuelarte/godddlint"
     import: "github.com/manuelarte/godddlint/plugin"
